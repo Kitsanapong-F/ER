@@ -1,0 +1,61 @@
+Table Department {
+  department_id varchar [pk]
+  department_name varchar [not null]
+}
+
+Table Doctor {
+  doctor_id varchar [pk]
+  full_name varchar [not null]
+  specialization varchar
+  department_id varchar [not null]
+}
+
+Table Room {
+  room_id varchar [pk]
+  room_type varchar
+}
+
+
+Table Doctor_Room {
+  doctor_id varchar [pk]
+  room_id varchar [pk]
+}
+
+Table Patient {
+  patient_id varchar [pk]
+  full_name varchar [not null]
+  disease varchar
+}
+
+Table Appointment {
+  appointment_id varchar [pk]
+  date date [not null]
+  time time [not null]
+  doctor_id varchar [not null]
+  patient_id varchar [not null]
+}
+
+Table Prescription {
+  prescription_id varchar [pk]
+  prescription_date date [not null]
+  advice text
+  appointment_id varchar [unique, not null]
+}
+
+
+
+
+Ref: Doctor.department_id > Department.department_id
+
+
+Ref: Doctor_Room.doctor_id > Doctor.doctor_id
+Ref: Doctor_Room.room_id > Room.room_id
+
+
+Ref: Appointment.doctor_id > Doctor.doctor_id
+
+
+Ref: Appointment.patient_id > Patient.patient_id
+
+
+Ref: Prescription.appointment_id - Appointment.appointment_id

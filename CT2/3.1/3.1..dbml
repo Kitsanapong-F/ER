@@ -1,0 +1,33 @@
+Table Customer {
+  customer_id varchar [pk]
+  full_name varchar [not null]
+  email varchar [unique, not null]
+  tel varchar
+}
+
+Table Order {
+  order_id varchar [pk]
+  order_name varchar
+  status varchar
+  customer_id varchar [not null]
+}
+
+Table Product {
+  product_id varchar [pk]
+  product_name varchar [not null]
+  product_price decimal(10, 2) [not null]
+}
+
+
+Table Order_Product {
+  order_id varchar [pk]
+  product_id varchar [pk]
+  quantity int [not null, default: 1]
+}
+
+
+Ref: Order.customer_id > Customer.customer_id
+
+
+Ref: Order_Product.order_id > Order.order_id
+Ref: Order_Product.product_id > Product.product_id
