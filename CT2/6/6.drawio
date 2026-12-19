@@ -1,0 +1,67 @@
+<mxfile host="65bd71144e">
+    <diagram id="ER-Q6-Doctor-Schedule" name="Page-1">
+        <mxGraphModel dx="1067" dy="775" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="850" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="chen-doctor" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;fontStyle=1;fillColor=#1e88e5;strokeColor=#0d47a1;fontColor=#ffffff;strokeWidth=2;" value="Doctor" vertex="1">
+                    <mxGeometry height="60" width="140" x="230" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="chen-schedule" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=16;fontStyle=1;fillColor=#1e88e5;strokeColor=#0d47a1;fontColor=#ffffff;strokeWidth=2;" value="Schedule" vertex="1">
+                    <mxGeometry height="60" width="140" x="650" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="chen-has" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#ffe0b2;strokeColor=#e65100;fontColor=#000000;strokeWidth=2;fontSize=15;fontStyle=1;" value="Has" vertex="1">
+                    <mxGeometry height="80" width="130" x="445" y="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="chen-doc-id" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#fff59d;strokeColor=#f57f17;fontColor=#000000;strokeWidth=2;fontSize=13;fontStyle=5;" value="Doctor_Id" vertex="1">
+                    <mxGeometry height="44" width="130" x="40" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="chen-doc-name" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#e8f5e9;strokeColor=#2e7d32;fontColor=#000000;strokeWidth=1.5;fontSize=13;" value="Full_Name" vertex="1">
+                    <mxGeometry height="44" width="130" x="20" y="168" as="geometry"/>
+                </mxCell>
+                <mxCell id="chen-doc-spec" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#e8f5e9;strokeColor=#2e7d32;fontColor=#000000;strokeWidth=1.5;fontSize=13;" value="Specialization" vertex="1">
+                    <mxGeometry height="44" width="130" x="40" y="256" as="geometry"/>
+                </mxCell>
+                <mxCell id="chen-sch-id" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#fff59d;strokeColor=#f57f17;fontColor=#000000;strokeWidth=2;fontSize=13;fontStyle=5;" value="Schedule_Id" vertex="1">
+                    <mxGeometry height="44" width="130" x="850" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="chen-sch-date" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#e8f5e9;strokeColor=#2e7d32;fontColor=#000000;strokeWidth=1.5;fontSize=13;" value="Date" vertex="1">
+                    <mxGeometry height="44" width="130" x="870" y="168" as="geometry"/>
+                </mxCell>
+                <mxCell id="chen-sch-time" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#e8f5e9;strokeColor=#2e7d32;fontColor=#000000;strokeWidth=1.5;fontSize=13;" value="Time" vertex="1">
+                    <mxGeometry height="44" width="130" x="850" y="256" as="geometry"/>
+                </mxCell>
+                <mxCell id="edge-doc-id" edge="1" parent="1" source="chen-doc-id" style="edgeStyle=none;html=1;endArrow=none;endFill=0;strokeWidth=2;strokeColor=#455a64;" target="chen-doctor">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="edge-doc-name" edge="1" parent="1" source="chen-doc-name" style="edgeStyle=none;html=1;endArrow=none;endFill=0;strokeWidth=2;strokeColor=#455a64;" target="chen-doctor">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="edge-doc-spec" edge="1" parent="1" source="chen-doc-spec" style="edgeStyle=none;html=1;endArrow=none;endFill=0;strokeWidth=2;strokeColor=#455a64;" target="chen-doctor">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="edge-sch-id" edge="1" parent="1" source="chen-schedule" style="edgeStyle=none;html=1;endArrow=none;endFill=0;strokeWidth=2;strokeColor=#455a64;" target="chen-sch-id">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="edge-sch-date" edge="1" parent="1" source="chen-schedule" style="edgeStyle=none;html=1;endArrow=none;endFill=0;strokeWidth=2;strokeColor=#455a64;" target="chen-sch-date">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="edge-sch-time" edge="1" parent="1" source="chen-schedule" style="edgeStyle=none;html=1;endArrow=none;endFill=0;strokeWidth=2;strokeColor=#455a64;" target="chen-sch-time">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="edge-doc-has" edge="1" parent="1" source="chen-doctor" style="edgeStyle=none;html=1;endArrow=none;endFill=0;strokeWidth=2;strokeColor=#455a64;" target="chen-has">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="edge-has-sch" edge="1" parent="1" source="chen-has" style="edgeStyle=none;html=1;endArrow=none;endFill=0;strokeWidth=2;strokeColor=#455a64;" target="chen-schedule">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="card-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontColor=#d32f2f;fontSize=16;fontStyle=1;" value="1" vertex="1">
+                    <mxGeometry height="30" width="40" x="385" y="155" as="geometry"/>
+                </mxCell>
+                <mxCell id="card-n" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontColor=#d32f2f;fontSize=16;fontStyle=1;" value="N" vertex="1">
+                    <mxGeometry height="30" width="40" x="595" y="155" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

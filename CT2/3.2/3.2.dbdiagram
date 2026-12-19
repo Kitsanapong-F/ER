@@ -6,10 +6,144 @@
   "defaultView": {
     "detailLevel": "All",
     "relationshipMode": "All",
-    "tablePositions": [],
+    "tablePositions": [
+      {
+        "name": "Prescription",
+        "schemaName": "public",
+        "x": 40,
+        "y": 40
+      },
+      {
+        "name": "Appointment",
+        "schemaName": "public",
+        "x": 420,
+        "y": 40
+      },
+      {
+        "name": "Patient",
+        "schemaName": "public",
+        "x": 800,
+        "y": 40
+      },
+      {
+        "name": "Doctor",
+        "schemaName": "public",
+        "x": 420,
+        "y": 340
+      },
+      {
+        "name": "Department",
+        "schemaName": "public",
+        "x": 800,
+        "y": 340
+      },
+      {
+        "name": "Doctor_Room",
+        "schemaName": "public",
+        "x": 420,
+        "y": 620
+      },
+      {
+        "name": "Room",
+        "schemaName": "public",
+        "x": 800,
+        "y": 620
+      }
+    ],
     "tableGroupCollapseStates": [],
     "stickyNoteLayouts": [],
-    "referencePaths": [],
+    "referencePaths": [
+      {
+        "firstFieldNames": [
+          "department_id"
+        ],
+        "firstTableName": "Doctor",
+        "firstSchemaName": "public",
+        "firstRelation": "*",
+        "secondFieldNames": [
+          "department_id"
+        ],
+        "secondTableName": "Department",
+        "secondSchemaName": "public",
+        "secondRelation": "1",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "doctor_id"
+        ],
+        "firstTableName": "Doctor_Room",
+        "firstSchemaName": "public",
+        "firstRelation": "*",
+        "secondFieldNames": [
+          "doctor_id"
+        ],
+        "secondTableName": "Doctor",
+        "secondSchemaName": "public",
+        "secondRelation": "1",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "room_id"
+        ],
+        "firstTableName": "Doctor_Room",
+        "firstSchemaName": "public",
+        "firstRelation": "*",
+        "secondFieldNames": [
+          "room_id"
+        ],
+        "secondTableName": "Room",
+        "secondSchemaName": "public",
+        "secondRelation": "1",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "doctor_id"
+        ],
+        "firstTableName": "Appointment",
+        "firstSchemaName": "public",
+        "firstRelation": "*",
+        "secondFieldNames": [
+          "doctor_id"
+        ],
+        "secondTableName": "Doctor",
+        "secondSchemaName": "public",
+        "secondRelation": "1",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "patient_id"
+        ],
+        "firstTableName": "Appointment",
+        "firstSchemaName": "public",
+        "firstRelation": "*",
+        "secondFieldNames": [
+          "patient_id"
+        ],
+        "secondTableName": "Patient",
+        "secondSchemaName": "public",
+        "secondRelation": "1",
+        "checkPoints": []
+      },
+      {
+        "firstFieldNames": [
+          "appointment_id"
+        ],
+        "firstTableName": "Prescription",
+        "firstSchemaName": "public",
+        "firstRelation": "1",
+        "secondFieldNames": [
+          "appointment_id"
+        ],
+        "secondTableName": "Appointment",
+        "secondSchemaName": "public",
+        "secondRelation": "1",
+        "checkPoints": []
+      }
+    ],
     "elementPositions": [],
     "groupCollapseStates": [],
     "linkPaths": []

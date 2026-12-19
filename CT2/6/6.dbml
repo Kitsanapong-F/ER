@@ -1,0 +1,14 @@
+Table Doctor {
+  doctor_id varchar [pk]
+  full_name varchar [not null]
+  specialization varchar
+}
+
+Table Schedule {
+  schedule_id varchar [pk]
+  date date [not null]
+  time time [not null]
+  doctor_id varchar [not null]
+}
+
+Ref: Schedule.doctor_id > Doctor.doctor_id

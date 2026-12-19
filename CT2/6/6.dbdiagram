@@ -1,0 +1,47 @@
+{
+  "version": "4.0.0",
+  "darkMode": true,
+  "gridEnabling": false,
+  "currentViewName": null,
+  "defaultView": {
+    "detailLevel": "All",
+    "relationshipMode": "All",
+    "tablePositions": [
+      {
+        "name": "Doctor",
+        "schemaName": "public",
+        "x": 80,
+        "y": 100
+      },
+      {
+        "name": "Schedule",
+        "schemaName": "public",
+        "x": 455,
+        "y": 94
+      }
+    ],
+    "tableGroupCollapseStates": [],
+    "stickyNoteLayouts": [],
+    "referencePaths": [
+      {
+        "firstFieldNames": [
+          "doctor_id"
+        ],
+        "firstTableName": "Schedule",
+        "firstSchemaName": "public",
+        "firstRelation": "*",
+        "secondFieldNames": [
+          "doctor_id"
+        ],
+        "secondTableName": "Doctor",
+        "secondSchemaName": "public",
+        "secondRelation": "1",
+        "checkPoints": []
+      }
+    ],
+    "elementPositions": [],
+    "groupCollapseStates": [],
+    "linkPaths": []
+  },
+  "views": {}
+}
